@@ -1,4 +1,4 @@
-Welcome to the VPS-for-MN wiki!
+# Welcome to the VPS-for-MN wiki!
 
 This will be the place to put some details about technical choices in the main installation tuto.
 
